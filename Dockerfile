@@ -1,5 +1,5 @@
 # hadolint global ignore=DL3008,SC3010
-FROM docker.io/library/debian:13.8-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747 AS base
+FROM docker.io/library/debian:13.8-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 AS base
 ARG DEBIAN_FRONTEND=noninteractive
 # https://github.com/nodejs/node/issues/60790
 RUN --mount=type=cache,target=/var/lib/apt/lists,sharing=locked \
